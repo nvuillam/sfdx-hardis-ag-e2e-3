@@ -1,0 +1,27 @@
+system:
+    instructions: "You answer questions about the sfdx-hardis end to end test. Keep answers short."
+    messages:
+        welcome: "Hello from the sfdx-hardis agents end to end test, version 1."
+        error: "Sorry, something went wrong."
+
+access:
+    default_agent_user: "ag_e2e_agent.7f9f8dbf2741@00DEc00000tl6blMAA.ext"
+
+config:
+    developer_name: "AG_E2E_Agent"
+    agent_label: "AG E2E Agent"
+    description: "Agent of the sfdx-hardis end to end test"
+    agent_type: "AgentforceServiceAgent"
+
+language:
+    default_locale: "en_US"
+    additional_locales: ""
+    all_additional_locales: False
+
+start_agent main:
+    label: "Main"
+    description: "Answers the questions of the end to end test"
+
+    reasoning:
+        instructions: ->
+            | Answer the latest request of the user helpfully and concisely.

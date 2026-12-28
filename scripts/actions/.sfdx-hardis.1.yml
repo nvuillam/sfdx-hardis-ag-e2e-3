@@ -1,0 +1,20 @@
+commandsPreDeploy:
+  - id: ced03a49-9418-46ee-8cee-da1f243e029d
+    label: Create the running user of agent AG_E2E_Agent when the org has none
+    type: agent-running-user
+    command: ""
+    context: all
+    parameters:
+      agentName: AG_E2E_Agent
+    allowFailure: false
+    runOnlyOnceByOrg: false
+commandsPostDeploy:
+  - id: cb4e4aa5-f88c-4b8d-adcd-8036d39de1d0
+    label: Publish agent AG_E2E_Agent and activate the new version
+    type: agent-publish
+    command: ""
+    context: process-deployment-only
+    parameters:
+      agentName: AG_E2E_Agent
+    allowFailure: false
+    runOnlyOnceByOrg: true
