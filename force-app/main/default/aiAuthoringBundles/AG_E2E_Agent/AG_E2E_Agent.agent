@@ -1,7 +1,7 @@
 system:
     instructions: "You answer questions about the sfdx-hardis end to end test. Keep answers short."
     messages:
-        welcome: "Hello from the sfdx-hardis agents end to end test, version 1."
+        welcome: "Hello from the sfdx-hardis agents end to end test, version 2."
         error: "Sorry, something went wrong."
 
 access:
