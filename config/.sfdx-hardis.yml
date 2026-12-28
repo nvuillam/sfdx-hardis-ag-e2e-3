@@ -1,0 +1,6 @@
+projectName: sfdx-hardis-ag-e2e
+developmentBranch: integration
+useDeltaDeployment: false
+testLevel: NoTestRun
+autoCleanTypes:
+  - autoAddAgentsDeploymentActions
